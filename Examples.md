@@ -1,4 +1,3 @@
-# Examples
 ## `Pipeline` example with `Step` 
 ```
 import pandas as pd
