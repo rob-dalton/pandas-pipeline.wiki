@@ -1,4 +1,3 @@
-# Documentation
 * _`Pipeline(self, source, extract, transformations, load)`_
   * A data pipeline. Comprised of a data object (a DataFrame) and a set of Steps.
     * `source`: The data source for the pipeline. Either a DataFrame object or fpath of CSV file to read.
